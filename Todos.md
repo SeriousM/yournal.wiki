@@ -1,3 +1,4 @@
 - [ ] Hide Posts per default -> click on :eyes: to reveal it
 - [ ] Show GitHub banner (fork)
 - [ ] Don't load all posts at once
+- [ ] Add Google Analytics
