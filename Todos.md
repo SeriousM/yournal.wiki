@@ -6,3 +6,4 @@
 - [ ] Delete of posts
 - [ ] Markdown Preview
  - [epic-editor](http://atmospherejs.com/package/epic-editor)
+- [ ] Tag support (@ or #)
