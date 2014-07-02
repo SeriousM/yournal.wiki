@@ -2,3 +2,7 @@
 - [ ] Show GitHub banner (fork)
 - [ ] Don't load all posts at once
 - [ ] Add Google Analytics
+- [ ] Edit of posts
+- [ ] Delete of posts
+- [ ] Markdown Preview
+ - [epic-editor](http://atmospherejs.com/package/epic-editor)
