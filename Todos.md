@@ -1,9 +1,13 @@
-- [ ] Hide Posts per default -> click on :eyes: to reveal it
 - [ ] Show GitHub banner (fork)
 - [ ] Don't load all posts at once
 - [ ] Add Google Analytics
 - [ ] Edit of posts
 - [ ] Delete of posts
 - [ ] Markdown Preview
- - [epic-editor](http://atmospherejs.com/package/epic-editor)
+ - [Showdown with GitHub Flavour](https://gist.github.com/jorilallo/1283095) (todo: remove github stuff)
+ - [epic-editor](http://atmospherejs.com/package/epic-editor) (set custom parser)
 - [ ] Tag support (@ or #)
+ - can be realized with the custom showdown parser
+- Settings
+ - [ ] Hide header
+ - [ ] Show / Hide posts per default (click on :eyes: to reveal it)
