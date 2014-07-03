@@ -16,3 +16,5 @@
 - Emoji support
  - [ ] In text input
  - [x] In rendered area
+- [ ] Import
+- [ ] Export
