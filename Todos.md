@@ -13,4 +13,6 @@
  - [ ] Show / Hide posts per default (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
 - [ ] Better mobile experience
-- [ ] Emoji support
+- Emoji support
+ - [ ] In text area
+ - [ ] In rendered area
