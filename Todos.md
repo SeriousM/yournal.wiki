@@ -10,7 +10,7 @@
  - can be realized with the custom showdown parser
 - Settings
  - [ ] Hide header
- - [ ] Show / Hide posts per default (click on :eyes: to reveal it)
+ - [x] Show / Hide posts per default (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
 - [ ] Better mobile experience
 - Emoji support
