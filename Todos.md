@@ -14,5 +14,5 @@
 - [ ] Intro page to show what this is about
 - [ ] Better mobile experience
 - Emoji support
- - [ ] In text area
- - [ ] In rendered area
+ - [ ] In text input
+ - [x] In rendered area
