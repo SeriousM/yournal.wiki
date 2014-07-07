@@ -19,3 +19,5 @@
  - [x] In rendered area
 - [ ] Import
 - [ ] Export
+- [ ] "Empty-Message" if no posts were created yet
+ - can be done via {#each ..}...{#else}create a new post please{/each}. (maybe experimental and does not work)
