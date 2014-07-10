@@ -24,3 +24,5 @@
 - [x] fix potential problem on creating a post
  - don't blindly add the passed in post; instead recreate the object to really only insert into the collection what should be there
 - [x] the autosize of the message box is resetted after creation
+- [x] renew the page header
+- [ ] add version number
