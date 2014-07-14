@@ -26,3 +26,5 @@
 - [x] the autosize of the message box is resetted after creation
 - [x] renew the page header
 - [x] add version number with link to github
+- [x] add logo
+- [x] add favicon
