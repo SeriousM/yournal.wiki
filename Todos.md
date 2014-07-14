@@ -1,6 +1,6 @@
-- [ ] Show GitHub banner (fork)
+- [x] Show GitHub banner (fork) - via version-number link
 - [ ] Don't load all posts at once
-- [ ] Add Google Analytics
+- [x] Add Google Analytics
 - [ ] Edit of posts
 - [ ] Delete of posts
 - [ ] Markdown Preview
