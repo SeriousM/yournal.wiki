@@ -8,6 +8,7 @@
  - [epic-editor](http://atmospherejs.com/package/epic-editor) (set custom parser)
 - [ ] Tag support (@ or #)
  - can be realized with the custom showdown parser
+ - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
 - Settings
  - [ ] Hide header
  - [ ] Show / Hide posts per default
@@ -16,6 +17,7 @@
 - [ ] Better mobile experience
 - Emoji support
  - [ ] In text input
+  - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
  - [x] In rendered area
 - [ ] Import of posts
 - [ ] Export of posts
