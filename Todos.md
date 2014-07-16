@@ -20,7 +20,9 @@
   - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
  - [x] In rendered area
 - [ ] Import of posts
+ - with check of user's password (https://dweldon.silvrback.com/check-password)
 - [ ] Export of posts
+ - with check of user's password (https://dweldon.silvrback.com/check-password)
 - [x] "Empty-Message" if no posts were created yet
  - can be done via {#each ..}...{#else}create a new post please{/each}. (maybe experimental and does not work)
 - [x] fix potential problem on creating a post
