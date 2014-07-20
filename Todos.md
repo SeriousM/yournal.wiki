@@ -32,3 +32,7 @@
 - [x] add version number with link to github
 - [x] add logo
 - [x] add favicon
+- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
+- [ ] add shortcut-support via [keymaster](http://atmospherejs.com/package/keymaster)
+ - show/hide all posts
+ - hide UI to protect against keen eyes
