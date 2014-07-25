@@ -1,3 +1,5 @@
+###User faced features
+
 - [x] Show GitHub banner (fork) - via version-number link
 - [ ] Don't load all posts at once
 - [x] Add Google Analytics
@@ -14,7 +16,7 @@
  - [ ] Show / Hide posts per default
 - [x] Show / Hide posts per click (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
-- [ ] Better mobile experience
+- [x] Better mobile experience
 - Emoji support
  - [ ] In text input
   - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
@@ -32,7 +34,10 @@
 - [x] add version number with link to github
 - [x] add logo
 - [x] add favicon
-- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
 - [ ] add shortcut-support via [keymaster](http://atmospherejs.com/package/keymaster)
  - show/hide all posts
  - hide UI to protect against keen eyes
+
+###Technical
+- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
+- [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages
