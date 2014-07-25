@@ -16,8 +16,10 @@
  - [ ] Show / Hide posts per default
 - [x] Show / Hide posts per click (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
-- [x] Better mobile experience
+- Better mobile experience
+ - [x] Fix the text-area part
  - [ ] Fix the menu for mobile devices (margin/padding)
+ - [ ] Find another date/time-picker that is mobile-friendly
 - Emoji support
  - [ ] In text input
   - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
