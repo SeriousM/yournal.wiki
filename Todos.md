@@ -17,6 +17,7 @@
 - [x] Show / Hide posts per click (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
 - [x] Better mobile experience
+ - [ ] Fix the menu for mobile devices (margin/padding)
 - Emoji support
  - [ ] In text input
   - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
