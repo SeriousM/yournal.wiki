@@ -44,3 +44,4 @@
 ###Technical
 - [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
 - [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages
+- [ ] evaluate [meteor-stupid-models](https://github.com/channikhabra/meteor-stupid-models) if it's useful
