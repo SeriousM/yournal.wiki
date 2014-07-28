@@ -2,6 +2,8 @@
 
 - [x] Show GitHub banner (fork) - via version-number link
 - [ ] Don't load all posts at once
+ - Have a button to load the list of posts if setting is set to hide them initially
+- [ ] Expand / Collapse all posts button
 - [x] Add Google Analytics
 - [ ] Edit of posts
 - [ ] Delete of posts
@@ -14,6 +16,7 @@
 - Settings
  - [ ] Hide header
  - [ ] Show / Hide posts per default
+ - [ ] Expand / Collapse posts per default
 - [x] Show / Hide posts per click (click on :eyes: to reveal it)
 - [ ] Intro page to show what this is about
 - Better mobile experience
