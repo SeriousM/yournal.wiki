@@ -43,6 +43,7 @@
 - [ ] add shortcut-support via [keymaster](http://atmospherejs.com/package/keymaster)
  - show/hide all posts
  - hide UI to protect against keen eyes
+- [ ] Geo-Tagging of messages
 
 ###Technical
 - [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
