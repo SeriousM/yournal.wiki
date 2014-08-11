@@ -45,6 +45,7 @@
  - hide UI to protect against keen eyes
 - [ ] Geo-Tagging of messages
 - [ ] Edit-Mode Close-Protection ("wanna leave this page?")
+- [ ] Change Password
 
 ###Technical
 - [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
