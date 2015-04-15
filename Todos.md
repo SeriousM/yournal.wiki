@@ -1,5 +1,11 @@
-###User faced features
+###Technical
+- [ ] update to latest version (1.1.?)
+- [ ] use https://atmospherejs.com/msavin/mongol and https://atmospherejs.com/msavin/jetsetter
+- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
+- [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages
+- [ ] evaluate [meteor-stupid-models](https://github.com/channikhabra/meteor-stupid-models) if it's useful
 
+###User faced features
 - [x] Show GitHub banner (fork) - via version-number link
 - [ ] Don't load all posts at once
  - Have a button to load the list of posts if setting is set to hide them initially
@@ -46,8 +52,3 @@
 - [ ] Geo-Tagging of messages
 - [ ] Edit-Mode Close-Protection ("wanna leave this page?")
 - [ ] Change Password
-
-###Technical
-- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
-- [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages
-- [ ] evaluate [meteor-stupid-models](https://github.com/channikhabra/meteor-stupid-models) if it's useful
