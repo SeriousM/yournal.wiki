@@ -5,7 +5,7 @@
  - Have a button to load the list of posts if setting is set to hide them initially
 - [ ] Expand / Collapse all posts button
 - [x] Add Google Analytics
-- [ ] Edit of posts
+- [ ] Edit of posts (5 to 10 minutes after save)
 - [ ] Delete of posts
 - [ ] Markdown Preview
  - [Showdown with GitHub Flavour](https://gist.github.com/jorilallo/1283095) (todo: remove github stuff)
