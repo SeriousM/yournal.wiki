@@ -9,12 +9,13 @@
 - [x] Show GitHub banner (fork) - via version-number link
 - [ ] Don't load all posts at once
  - Have a button to load the list of posts if setting is set to hide them initially
+ - Load only post headers and load post content for shown posts only (store in session)
 - [ ] Expand / Collapse all posts button
 - [x] Add Google Analytics
 - [ ] Edit of posts (5 to 10 minutes after save)
 - [ ] Delete of posts
 - [ ] Markdown Preview
- - [Showdown with GitHub Flavour](https://gist.github.com/jorilallo/1283095) (todo: remove github stuff)
+ - render now with [perak:markdown](https://atmospherejs.com/perak/markdown)
  - [epic-editor](http://atmospherejs.com/package/epic-editor) (set custom parser)
 - [ ] Tag support (@ or #)
  - can be realized with the custom showdown parser
