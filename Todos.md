@@ -1,8 +1,8 @@
 ###Technical
-- [ ] update to latest version (1.1.?)
-- [ ] use https://atmospherejs.com/msavin/mongol and https://atmospherejs.com/msavin/jetsetter
-- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support
-- [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages
+- [x] update to latest version (1.1.0.2)
+- [x] use https://atmospherejs.com/msavin/mongol and https://atmospherejs.com/msavin/jetsetter
+- [ ] add [zones.js](https://atmospherejs.com/package/zones) for better debugging support (still needed?)
+- [ ] add [meteor-live-update](https://github.com/channikhabra/meteor-live-update) for live css/html/js push instead reloading pages (already in meteor included / supported as package?)
 - [ ] evaluate [meteor-stupid-models](https://github.com/channikhabra/meteor-stupid-models) if it's useful
 
 ###User faced features
