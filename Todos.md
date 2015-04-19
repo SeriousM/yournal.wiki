@@ -51,5 +51,5 @@
  - show/hide all posts
  - hide UI to protect against keen eyes
 - [ ] Geo-Tagging of messages
-- [ ] Edit-Mode Close-Protection ("wanna leave this page?")
+- [x] Edit-Mode Close-Protection ("wanna leave this page?")
 - [ ] Change Password
