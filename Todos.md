@@ -16,7 +16,7 @@
 - [ ] Delete of posts
 - [ ] Markdown Preview
  - render now with [perak:markdown](https://atmospherejs.com/perak/markdown)
- - [epic-editor](http://atmospherejs.com/package/epic-editor) (set custom parser)
+ - [epic-editor](https://atmospherejs.com/parhelium/epic-editor) (set custom parser)
 - [ ] Tag support (@ or #)
  - can be realized with the custom showdown parser
  - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
