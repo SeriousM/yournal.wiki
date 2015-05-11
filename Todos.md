@@ -7,6 +7,7 @@
 
 ###User faced features
 - [x] Show GitHub banner (fork) - via version-number link
+- [ ] Enable image upload via https://github.com/CollectionFS/Meteor-CollectionFS
 - [ ] Don't load all posts at once
  - Have a button to load the list of posts if setting is set to hide them initially
  - Load only post headers and load post content for shown posts only (store in session)
