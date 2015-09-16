@@ -54,3 +54,5 @@
 - [ ] Geo-Tagging of messages
 - [x] Edit-Mode Close-Protection ("wanna leave this page?")
 - [ ] Change Password
+- [ ] Session timeout (session will end after 10 minutes inactivity)
+- [ ] Draft auto-save
