@@ -30,7 +30,7 @@
 - Better mobile experience
  - [x] Fix the text-area part
  - [ ] Fix the menu for mobile devices (margin/padding)
- - [ ] Find another date/time-picker that is mobile-friendly
+ - [ ] Replace the date/time-picker with http://amsul.ca/pickadate.js/date/ (mobile friendly)
 - Emoji support
  - [ ] In text input
   - [at.js](https://github.com/ichord/At.js) is a very very good way to implement it
